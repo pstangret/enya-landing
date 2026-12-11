@@ -1,0 +1,1172 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ENYA · Zwiedzaj miasto jak w grze</title>
+    <meta
+      name="description"
+      content="ENYA dopasowuje questy do Twojego stylu podróżowania. Odkrywaj ukryte miejsca, zbieraj punkty i odbieraj nagrody u lokalnych partnerów. Świąteczne questy w 6 miastach od 1 grudnia do 15 stycznia."
+    />
+    <meta name="theme-color" content="#16123D" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ENYA · Zwiedzaj miasto jak w grze" />
+    <meta property="og:description" content="Świąteczne questy w 6 miastach. Od 1 grudnia do 15 stycznia." />
+    <meta property="og:image" content="https://start.enya-app.com/assets/img/og.jpg" />
+    <meta property="og:url" content="https://start.enya-app.com/" />
+    <link rel="canonical" href="https://start.enya-app.com/" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="preload"
+      href="assets/fonts/archivo-latin-wdth-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/rubik-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <aside class="strip" data-festive aria-label="Pilotaż" data-i18n-aria="stripLabel">
+      <div class="wrap">
+        <p data-i18n="pilotBar">Świąteczne questy w 6 miastach. Od 1 grudnia do 15 stycznia.</p>
+        <a href="#pilot" data-i18n="pilotMore">Szczegóły pilotażu</a>
+      </div>
+    </aside>
+
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="logo" href="#top" aria-label="ENYA">
+          <svg
+            width="24"
+            height="30"
+            viewBox="0 0 24 30"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 2.5a7.5 7.5 0 0 0-7.5 7.5c0 4.6 4.3 8 7.5 11.5 3.2-3.5 7.5-6.9 7.5-11.5A7.5 7.5 0 0 0 12 2.5z"
+            />
+            <circle cx="12" cy="10" r="2.6" />
+            <path d="M12 21.5l-3.2 5.5M12 21.5l2.8 3 2.6 0.6" />
+          </svg>
+          <span>ENYA</span>
+        </a>
+        <nav class="main-nav" aria-label="Nawigacja" data-i18n-aria="navLabel">
+          <a href="#jak" data-i18n="nav1">Jak to działa</a>
+          <a href="#pilot" data-i18n="nav2">Pilotaż</a>
+          <a href="#miasta" data-i18n="nav3">Miasta</a>
+          <a href="#partnerzy" data-i18n="nav4">Dla partnerów</a>
+          <a href="#faq" data-i18n="nav5">FAQ</a>
+        </nav>
+        <div class="bar-right">
+          <div class="lang" role="group" aria-label="Język / Language">
+            <button type="button" data-lang="pl" aria-pressed="true">PL</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a class="btn btn-primary nav-play only-desk" href="#pobierz" data-web data-i18n="play">Zagraj</a>
+          <button
+            class="menu-btn only-mob"
+            type="button"
+            aria-label="Menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#FFFFFF"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M4 8h16M4 16h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <nav
+        id="mobile-nav"
+        class="wrap mobile-nav only-mob"
+        aria-label="Menu mobilne"
+        data-i18n-aria="navMobLabel"
+        hidden
+      >
+        <a href="#jak" data-i18n="nav1">Jak to działa</a>
+        <a href="#pilot" data-i18n="nav2">Pilotaż</a>
+        <a href="#miasta" data-i18n="nav3">Miasta</a>
+        <a href="#partnerzy" data-i18n="nav4">Dla partnerów</a>
+        <a href="#faq" data-i18n="nav5">FAQ</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 1. Hero -->
+      <section id="top" class="hero">
+        <div class="hero-copy">
+          <h1 class="display" data-i18n-html="h1">Zwiedzaj miasto<br />jak w grze.</h1>
+          <p class="sub" data-i18n="sub">
+            ENYA dopasowuje questy do Twojego stylu podróżowania. Odkrywaj ukryte miejsca, zbieraj punkty i
+            odbieraj nagrody u lokalnych partnerów.
+          </p>
+          <div class="hero-cta only-desk">
+            <a class="btn btn-primary" href="#pobierz" data-web data-i18n="ctaWeb">Zagraj w przeglądarce</a>
+            <div class="qr-row">
+              <div
+                class="qr"
+                role="img"
+                aria-label="Kod QR: ENYA w przeglądarce telefonu"
+                data-i18n-aria="qrAlt"
+              >
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 164 164"
+                >
+                  <g transform="scale(4)">
+                    <path fill="#fff" d="M0 0h41v41h-41z" />
+                    <path
+                      stroke="#16123d"
+                      d="M2 2.5h7m1 0h5m1 0h4m2 0h6m2 0h1m1 0h7m-37 1h1m5 0h1m4 0h2m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m4 0h4m2 0h1m2 0h2m2 0h1m2 0h1m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m2 0h3m3 0h2m1 0h1m3 0h1m4 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m2 0h3m2 0h3m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h2m5 0h5m2 0h1m1 0h1m5 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m2 0h2m2 0h3m2 0h2m1 0h2m1 0h3m-29 1h1m3 0h1m1 0h3m2 0h2m1 0h1m2 0h2m1 0h3m1 0h1m4 0h5m2 0h1m-35 1h3m3 0h1m1 0h1m1 0h3m1 0h1m3 0h4m2 0h4m1 0h5m-35 1h4m1 0h1m2 0h4m1 0h1m1 0h2m5 0h6m2 0h1m-28 1h1m4 0h1m1 0h1m1 0h1m3 0h3m1 0h1m2 0h1m2 0h1m3 0h2m1 0h2m-36 1h2m2 0h1m1 0h2m1 0h5m1 0h3m3 0h2m5 0h4m2 0h3m-37 1h1m4 0h1m1 0h1m4 0h5m1 0h1m1 0h1m1 0h2m1 0h4m3 0h2m1 0h2m-34 1h2m1 0h3m2 0h2m2 0h3m2 0h6m1 0h1m2 0h5m-35 1h2m1 0h1m6 0h1m1 0h1m4 0h1m2 0h5m1 0h3m2 0h2m1 0h1m-33 1h1m3 0h1m1 0h1m1 0h2m1 0h2m1 0h4m1 0h2m1 0h1m3 0h4m1 0h3m-29 1h1m2 0h1m1 0h2m3 0h1m5 0h1m1 0h5m2 0h4m-36 1h5m1 0h1m2 0h1m2 0h1m1 0h2m2 0h1m1 0h1m1 0h4m1 0h1m2 0h2m2 0h1m-35 1h1m2 0h1m1 0h1m1 0h2m3 0h2m1 0h3m3 0h1m1 0h1m2 0h2m1 0h3m2 0h2m-35 1h2m1 0h1m1 0h1m1 0h1m1 0h4m3 0h1m1 0h5m5 0h3m2 0h1m-34 1h3m3 0h4m1 0h4m2 0h1m2 0h1m1 0h1m1 0h5m1 0h2m-33 1h1m1 0h5m1 0h5m2 0h1m4 0h5m2 0h1m1 0h1m1 0h4m-35 1h1m1 0h1m1 0h1m3 0h1m1 0h2m5 0h1m1 0h1m1 0h1m2 0h1m1 0h2m3 0h2m1 0h2m-36 1h2m4 0h2m1 0h3m2 0h1m2 0h8m2 0h4m2 0h4m-37 1h4m4 0h2m3 0h1m2 0h1m4 0h1m1 0h1m2 0h4m2 0h2m-31 1h1m1 0h2m1 0h2m2 0h3m1 0h3m4 0h9m2 0h1m-32 1h3m1 0h2m4 0h1m3 0h1m2 0h2m1 0h1m2 0h1m5 0h1m1 0h2m-36 1h2m2 0h1m1 0h2m1 0h4m1 0h2m1 0h1m1 0h4m5 0h5m1 0h1m1 0h1m-29 1h1m1 0h2m1 0h4m1 0h1m2 0h4m1 0h1m1 0h1m3 0h1m2 0h1m-36 1h7m1 0h3m1 0h5m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-33 1h1m5 0h1m3 0h5m2 0h1m1 0h1m1 0h2m1 0h1m1 0h3m3 0h3m-35 1h1m1 0h3m1 0h1m1 0h2m2 0h1m2 0h1m2 0h2m1 0h4m3 0h9m-37 1h1m1 0h3m1 0h1m2 0h3m1 0h2m2 0h2m4 0h1m3 0h1m1 0h3m1 0h1m1 0h2m-37 1h1m1 0h3m1 0h1m8 0h3m2 0h2m1 0h1m2 0h5m2 0h2m-35 1h1m5 0h1m2 0h3m1 0h1m1 0h7m1 0h1m2 0h2m1 0h1m2 0h1m1 0h2m-36 1h7m1 0h2m1 0h1m1 0h2m2 0h1m3 0h2m1 0h1m1 0h1m4 0h1m2 0h3"
+                    />
+                  </g>
+                </svg>
+              </div>
+              <div>
+                <p data-i18n="qr">Na telefonie? Zeskanuj kod i zagraj w przeglądarce telefonu.</p>
+                <div class="store-links" data-stores hidden>
+                  <a href="#pobierz" data-ios>App Store</a>
+                  <a href="#pobierz" data-android>Google Play</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a class="partner-link" href="#partnerzy" data-i18n="partnerLink"
+            >Prowadzisz lokal lub instytucję? Zobacz ofertę dla partnerów</a
+          >
+        </div>
+
+        <div class="hero-visual">
+          <img
+            data-festive
+            src="assets/img/hero.webp"
+            width="900"
+            height="900"
+            alt="Rynek Starego Miasta w Warszawie ze świątecznymi iluminacjami"
+            data-i18n-alt="heroAlt"
+            fetchpriority="high"
+          />
+          <!-- Stand-in for a real screenshot of the ENYA map screen -->
+          <div class="phone" aria-hidden="true">
+            <div class="screen">
+              <div class="notch"></div>
+              <div style="padding: 40px 14px 10px; display: flex; flex-direction: column; gap: 9px">
+                <div style="display: flex; justify-content: space-between; align-items: baseline">
+                  <span style="font-size: 18px; font-weight: 700; letter-spacing: -0.02em">Warszawa</span
+                  ><span style="font-size: 10px; font-weight: 600; color: #c9c3f2">103 miejsca</span>
+                </div>
+                <div style="display: flex; gap: 6px; font-size: 10px; font-weight: 600; line-height: 1.2">
+                  <span class="chip on">Wszystkie</span><span class="chip">Jedzenie</span
+                  ><span class="chip">Kultura</span>
+                </div>
+              </div>
+              <div style="position: relative; flex: 1; background: #1d1852">
+                <svg
+                  viewBox="0 0 270 460"
+                  preserveAspectRatio="xMidYMid slice"
+                  style="position: absolute; inset: 0; width: 100%; height: 100%"
+                >
+                  <path
+                    d="M-10 66L280 136M-10 266L280 211M64 -10L114 470M206 -10L174 470M-10 346L280 388"
+                    stroke="#2A2470"
+                    stroke-width="12"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M-10 156L132 178L280 66M20 470L94 306L-10 232M234 470L254 296L280 286"
+                    stroke="#262066"
+                    stroke-width="6"
+                    fill="none"
+                  />
+                  <path
+                    d="M60 56L106 96L152 160L160 220L202 250"
+                    stroke="#FF8FB1"
+                    stroke-width="3"
+                    stroke-dasharray="1 7"
+                    stroke-linecap="round"
+                    fill="none"
+                  />
+                  <circle cx="60" cy="56" r="12" fill="#FF8FB1" />
+                  <circle cx="106" cy="96" r="12" fill="#FF8FB1" />
+                  <circle cx="152" cy="160" r="12" fill="#FF8FB1" />
+                  <circle cx="160" cy="220" r="11" fill="#FFFFFF" stroke="#FF8FB1" stroke-width="2.5" />
+                  <circle cx="202" cy="250" r="11" fill="#FFFFFF" stroke="#FF8FB1" stroke-width="2.5" />
+                  <g
+                    font-family="Rubik, sans-serif"
+                    font-size="11"
+                    font-weight="700"
+                    fill="#16123D"
+                    text-anchor="middle"
+                  >
+                    <text x="60" y="60">1</text>
+                    <text x="106" y="100">2</text>
+                    <text x="152" y="164">3</text>
+                    <text x="160" y="224">4</text>
+                    <text x="202" y="254">5</text>
+                  </g>
+                  <g font-family="Rubik, sans-serif" font-size="8.5" font-weight="600" fill="#FFFFFF">
+                    <text x="78" y="53">Barbakan i mury</text>
+                    <text x="124" y="93">Rynek Starówki</text>
+                    <text x="170" y="157">Katedra św. Jana</text>
+                  </g>
+                </svg>
+                <div
+                  style="
+                    position: absolute;
+                    left: 12px;
+                    right: 12px;
+                    bottom: 76px;
+                    background: #2b2470;
+                    border: 1px solid rgba(201, 195, 242, 0.28);
+                    border-radius: 16px;
+                    padding: 12px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                  "
+                >
+                  <span style="font-size: 9.5px; font-weight: 600; color: #ff8fb1; line-height: 1.2"
+                    >Aktywny quest · 3 z 5</span
+                  >
+                  <span
+                    style="
+                      font-size: 13px;
+                      font-weight: 600;
+                      line-height: 1.25;
+                      white-space: nowrap;
+                      overflow: hidden;
+                      text-overflow: ellipsis;
+                    "
+                    >Stare Miasto: Barbakan, Rynek, katedra, Kolumna, Zamek</span
+                  >
+                  <span style="font-size: 10px; color: #c9c3f2; line-height: 1.3"
+                    >Następny: Kolumna Zygmunta</span
+                  >
+                  <div
+                    style="
+                      height: 5px;
+                      border-radius: 3px;
+                      background: #0a0820;
+                      overflow: hidden;
+                      margin-top: 3px;
+                    "
+                  >
+                    <div style="width: 60%; height: 100%; border-radius: 3px; background: #ff8fb1"></div>
+                  </div>
+                </div>
+                <div class="tabbar">
+                  <span
+                    ><svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#FFFFFF"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M15.5 8.5l-2 5-5 2 2-5z" /></svg
+                    >Odkrywaj</span
+                  >
+                  <span class="on"
+                    ><svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#FFFFFF"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M9 4L3 6.5V20l6-2.5 6 2.5 6-2.5V4l-6 2.5zM9 4v13.5M15 6.5V20" /></svg
+                    >Mapa</span
+                  >
+                  <span
+                    ><svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#FFFFFF"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="4" y="5" width="16" height="15" rx="2" />
+                      <path d="M4 10h16M9 3v4M15 3v4" /></svg
+                    >Plan</span
+                  >
+                  <span
+                    ><svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#FFFFFF"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 3l7 3v5.5c0 4.5-3 7.8-7 9.5-4-1.7-7-5-7-9.5V6zM9 12l2 2 4-4" /></svg
+                    >Questy</span
+                  >
+                  <span
+                    ><svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#FFFFFF"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M8 4h8v6a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 14v4M8.5 20h7"
+                      /></svg
+                    >Nagrody</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Pillars -->
+      <section class="pillars" aria-label="Co daje ENYA" data-i18n-aria="pillarsLabel">
+        <div class="wrap">
+          <div class="pillar">
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#FF8FB1"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M6 19a2 2 0 1 1 0-4 2 2 0 0 1 0 4zM18 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4zM8 17h7.5a3 3 0 0 0 0-6h-7a3 3 0 0 1 0-6H16"
+              />
+            </svg>
+            <h2 class="display" data-i18n="p1t">Trasa dopasowana do Ciebie</h2>
+            <p data-i18n="p1d">Krótki onboarding i questy pod Twój styl.</p>
+          </div>
+          <div class="pillar">
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#FF8FB1"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 21V4M5 4h11l-2 4 2 4H5" />
+            </svg>
+            <h2 class="display" data-i18n="p2t">Zwiedzanie jak gra</h2>
+            <p data-i18n="p2d">Questy, punkty i odznaki za odkryte miejsca.</p>
+          </div>
+          <div class="pillar">
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#FF8FB1"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7C10.5 7 8 6.5 8 4.5S10.5 3 12 7zM12 7c1.5 0 4-0.5 4-2.5S13.5 3 12 7z"
+              />
+            </svg>
+            <h2 class="display" data-i18n="p3t">Prawdziwe nagrody</h2>
+            <p data-i18n="p3d">Punkty wymieniasz u lokalnych partnerów.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. How it works -->
+      <section id="jak" class="section">
+        <div class="wrap stack">
+          <h2 class="display h2" data-i18n="howTitle">Jak to działa</h2>
+          <ol class="steps">
+            <li class="step">
+              <div class="rail" aria-hidden="true">
+                <span class="stop">1</span><span class="route"></span>
+              </div>
+              <div class="step-body">
+                <h3 class="display" data-i18n="s1t">Załóż konto</h3>
+                <p data-i18n="s1d">Załóż konto mailem i odpowiedz na kilka krótkich pytań.</p>
+                <div class="mini" aria-hidden="true">
+                  <div class="mini-screen">
+                    <div style="align-self: stretch; display: flex; gap: 4px">
+                      <span style="flex: 1; height: 3px; border-radius: 2px; background: #4c5bf0"></span
+                      ><span style="flex: 1; height: 3px; border-radius: 2px; background: #4c5bf0"></span
+                      ><span style="flex: 1; height: 3px; border-radius: 2px; background: #3a3380"></span
+                      ><span style="flex: 1; height: 3px; border-radius: 2px; background: #3a3380"></span
+                      ><span style="flex: 1; height: 3px; border-radius: 2px; background: #3a3380"></span
+                      ><span style="flex: 1; height: 3px; border-radius: 2px; background: #3a3380"></span
+                      ><span style="flex: 1; height: 3px; border-radius: 2px; background: #3a3380"></span>
+                    </div>
+                    <span style="font-size: 10px; font-weight: 600; color: #c9c3f2; line-height: 1.2"
+                      >Co Cię ciągnie · 02</span
+                    >
+                    <span style="font-size: 16px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em"
+                      >Co Cię najbardziej ciągnie w nowym mieście?</span
+                    >
+                    <span
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 8px;
+                        padding: 11px 12px;
+                        border-radius: 14px;
+                        background: #2b2470;
+                        font-size: 12px;
+                        font-weight: 600;
+                        line-height: 1.25;
+                      "
+                      >Historie miejsc i ludzi<span
+                        style="
+                          flex: none;
+                          width: 14px;
+                          height: 14px;
+                          border-radius: 50%;
+                          border: 1.5px solid #c9c3f2;
+                        "
+                      ></span
+                    ></span>
+                    <span
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 8px;
+                        padding: 11px 12px;
+                        border-radius: 14px;
+                        background: #2b2470;
+                        border: 1.5px solid #ff8fb1;
+                        font-size: 12px;
+                        font-weight: 600;
+                        line-height: 1.25;
+                      "
+                      >Miejsca, w których bywają mieszkańcy<span
+                        style="flex: none; width: 14px; height: 14px; border-radius: 50%; background: #ff8fb1"
+                      ></span
+                    ></span>
+                    <span
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 8px;
+                        padding: 11px 12px;
+                        border-radius: 14px;
+                        background: #2b2470;
+                        font-size: 12px;
+                        font-weight: 600;
+                        line-height: 1.25;
+                      "
+                      >Lokalne jedzenie i smaki<span
+                        style="
+                          flex: none;
+                          width: 14px;
+                          height: 14px;
+                          border-radius: 50%;
+                          border: 1.5px solid #c9c3f2;
+                        "
+                      ></span
+                    ></span>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="step">
+              <div class="rail" aria-hidden="true">
+                <span class="stop">2</span><span class="route"></span>
+              </div>
+              <div class="step-body">
+                <h3 class="display" data-i18n="s2t">Wybierz quest</h3>
+                <p data-i18n="s2d">Wybierz quest w swoim mieście albo w mieście, do którego jedziesz.</p>
+                <div class="mini" aria-hidden="true">
+                  <div class="mini-screen">
+                    <span class="pill">Na dobry początek</span>
+                    <span style="font-size: 16px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em"
+                      >Stare Miasto: Barbakan, Rynek, katedra, Kolumna, Zamek</span
+                    >
+                    <span style="font-size: 11px; color: #c9c3f2; line-height: 1.3">Mury, rynek i zamek</span>
+                    <div
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        gap: 6px;
+                        text-align: center;
+                        line-height: 1.25;
+                      "
+                    >
+                      <span
+                        style="
+                          flex: 1;
+                          padding: 9px 4px;
+                          border-radius: 12px;
+                          background: #2b2470;
+                          font-size: 12px;
+                          font-weight: 600;
+                        "
+                        >ok. 2 h<br /><span style="font-size: 9px; font-weight: 500; color: #c9c3f2"
+                          >zwiedzanie</span
+                        ></span
+                      >
+                      <span
+                        style="
+                          flex: 1;
+                          padding: 9px 4px;
+                          border-radius: 12px;
+                          background: #2b2470;
+                          font-size: 12px;
+                          font-weight: 600;
+                        "
+                        >34 min<br /><span style="font-size: 9px; font-weight: 500; color: #c9c3f2"
+                          >przejście</span
+                        ></span
+                      >
+                      <span
+                        style="
+                          flex: 1;
+                          padding: 9px 4px;
+                          border-radius: 12px;
+                          background: #2b2470;
+                          font-size: 12px;
+                          font-weight: 600;
+                        "
+                        >0,7 km<br /><span style="font-size: 9px; font-weight: 500; color: #c9c3f2"
+                          >dystans</span
+                        ></span
+                      >
+                    </div>
+                    <span class="app-btn">Biorę ten quest</span>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="step">
+              <div class="rail" aria-hidden="true">
+                <span class="stop">3</span><span class="route"></span>
+              </div>
+              <div class="step-body">
+                <h3 class="display" data-i18n="s3t">Zaliczaj przystanki</h3>
+                <p data-i18n="s3d">Check-in na miejscu, a w muzeach zdjęcie biletu.</p>
+                <div class="mini" aria-hidden="true">
+                  <div class="mini-screen">
+                    <span
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        align-items: center;
+                        gap: 6px;
+                        padding: 8px 12px;
+                        border-radius: 999px;
+                        background: #7fe0b4;
+                        color: #16123d;
+                        font-size: 11px;
+                        font-weight: 600;
+                        line-height: 1.2;
+                      "
+                      ><svg
+                        width="12"
+                        height="12"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#16123D"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M5 12.5l4.5 4.5L19 7.5" /></svg
+                      >Quest: 1 z 5 miejsc · +50 XP</span
+                    >
+                    <div
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-start;
+                        gap: 7px;
+                        padding: 14px;
+                        border-radius: 18px;
+                        background: #2b2470;
+                      "
+                    >
+                      <span class="pill">Następny przystanek · 2 z 5</span>
+                      <span
+                        style="font-size: 16px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em"
+                        >Rynek Starego Miasta</span
+                      >
+                      <span style="font-size: 10px; font-weight: 600; color: #c9c3f2; line-height: 1.2"
+                        >Śródmieście · Kultura</span
+                      >
+                      <span style="font-size: 12px; font-weight: 600; color: #ff8fb1; line-height: 1.2"
+                        >Jesteś na miejscu</span
+                      >
+                      <span style="font-size: 10.5px; line-height: 1.4"
+                        >Syrenka na środku Rynku to kopia, a oryginał z 1855 roku stoi dziś w Muzeum
+                        Warszawy.</span
+                      >
+                      <span class="app-btn">Jestem tutaj</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="step">
+              <div class="rail" aria-hidden="true">
+                <span class="stop goal"
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#16123D"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 21V4M5 4h11l-2 4 2 4H5" /></svg
+                ></span>
+              </div>
+              <div class="step-body">
+                <h3 class="display" data-i18n="s4t">Odbierz nagrody</h3>
+                <p data-i18n="s4d">
+                  Zbieraj punkty, odbieraj nagrody i zobacz swoje podsumowanie podróży (Wrapped).
+                </p>
+                <div class="mini" aria-hidden="true">
+                  <div class="mini-screen violet">
+                    <div style="align-self: stretch; display: flex; gap: 4px">
+                      <span style="flex: 1; height: 3px; border-radius: 2px; background: #ffffff"></span
+                      ><span style="flex: 1; height: 3px; border-radius: 2px; background: #ffffff"></span
+                      ><span
+                        style="
+                          flex: 1;
+                          height: 3px;
+                          border-radius: 2px;
+                          background: rgba(255, 255, 255, 0.35);
+                        "
+                      ></span
+                      ><span
+                        style="
+                          flex: 1;
+                          height: 3px;
+                          border-radius: 2px;
+                          background: rgba(255, 255, 255, 0.35);
+                        "
+                      ></span
+                      ><span
+                        style="
+                          flex: 1;
+                          height: 3px;
+                          border-radius: 2px;
+                          background: rgba(255, 255, 255, 0.35);
+                        "
+                      ></span
+                      ><span
+                        style="
+                          flex: 1;
+                          height: 3px;
+                          border-radius: 2px;
+                          background: rgba(255, 255, 255, 0.35);
+                        "
+                      ></span>
+                    </div>
+                    <span style="font-size: 11px; font-weight: 600; line-height: 1.2; margin-top: 4px"
+                      >Twój quest w liczbach</span
+                    >
+                    <span
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        align-items: baseline;
+                        gap: 8px;
+                        padding-bottom: 6px;
+                        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+                        font-size: 15px;
+                        font-weight: 600;
+                        line-height: 1;
+                      "
+                      ><span style="font-size: 44px; font-weight: 700; letter-spacing: -0.03em">5</span
+                      >miejsc</span
+                    >
+                    <span
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        align-items: baseline;
+                        gap: 8px;
+                        padding-bottom: 6px;
+                        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+                        font-size: 15px;
+                        font-weight: 600;
+                        line-height: 1;
+                      "
+                      ><span style="font-size: 44px; font-weight: 700; letter-spacing: -0.03em">0,7</span
+                      >km</span
+                    >
+                    <span
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        align-items: baseline;
+                        gap: 8px;
+                        padding-bottom: 6px;
+                        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+                        font-size: 15px;
+                        font-weight: 600;
+                        line-height: 1;
+                      "
+                      ><span style="font-size: 44px; font-weight: 700; letter-spacing: -0.03em">34</span
+                      >minuty</span
+                    >
+                    <span
+                      style="
+                        align-self: stretch;
+                        display: flex;
+                        align-items: baseline;
+                        gap: 8px;
+                        font-size: 15px;
+                        font-weight: 600;
+                        line-height: 1;
+                      "
+                      ><span style="font-size: 44px; font-weight: 700; letter-spacing: -0.03em">350</span>XP
+                      łącznie</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 4. Features -->
+      <section class="section section-top0">
+        <div class="wrap stack">
+          <h2 class="display h2" data-i18n="featTitle">Co znajdziesz w ENYA</h2>
+          <div class="features">
+            <div class="feature">
+              <h3 class="display" data-i18n="f1t">Questy tematyczne</h3>
+              <p data-i18n="f1d">Każdy z opcjonalnym lokalnym przystankiem kulinarnym.</p>
+            </div>
+            <div class="feature">
+              <h3 class="display" data-i18n="f2t">Ukryte miejsca</h3>
+              <p data-i18n="f2d">Miejsca i partnerzy, których nie ma w przewodnikach.</p>
+            </div>
+            <div class="feature">
+              <h3 class="display" data-i18n="f3t">Punkty i nagrody</h3>
+              <p data-i18n="f3d">Do odebrania u partnerów w Twoim mieście.</p>
+            </div>
+            <div class="feature">
+              <h3 class="display" data-i18n="f4t">Twoje miejsca i questy</h3>
+              <p data-i18n="f4d">Dodaj własne miejsce albo quest i pokaż je innym.</p>
+            </div>
+            <div class="feature">
+              <h3 class="display" data-i18n="f5t">Odznaki i profil podróżnika</h3>
+              <p data-i18n="f5d">Swój profil odkrywasz w trakcie gry.</p>
+            </div>
+            <div class="feature">
+              <h3 class="display" data-i18n="f6t">Wrapped</h3>
+              <p data-i18n="f6d">Podsumowanie podróży do udostępnienia linkiem i pomysł na kolejny cel.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Christmas pilot -->
+      <section id="pilot" class="pilot">
+        <div class="wrap">
+          <div class="pilot-copy">
+            <p class="label" data-i18n="pilotLabel">Świąteczny pilotaż w 6 miastach</p>
+            <h2 class="display" data-i18n-html="pilotDates">Od 1 grudnia<br />do 15 stycznia</h2>
+            <p class="years">2026/2027</p>
+            <p class="lead" data-i18n="pilotText">
+              Jarmarki, iluminacje i miejsca, których nie ma w przewodnikach. Zalicz quest u siebie, a potem
+              sprawdź, co czeka w innym mieście.
+            </p>
+            <p class="hook" data-i18n="pilotHook">
+              Zaliczyłeś jarmark u siebie? Sprawdź quest w innym mieście.
+            </p>
+            <a class="btn btn-dark" href="#pobierz" data-web data-i18n="pilotCta">Zagraj w pilotażu</a>
+          </div>
+          <div class="pilot-photo">
+            <img
+              src="assets/img/pilot.webp"
+              width="800"
+              height="1000"
+              loading="lazy"
+              alt="Jarmark bożonarodzeniowy w Poznaniu z diabelskim młynem"
+              data-i18n-alt="pilotAlt"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Cities -->
+      <section id="miasta" class="section">
+        <div class="wrap stack">
+          <div class="head-row">
+            <h2 class="display h2" data-i18n="citiesTitle">Miasta pilotażu</h2>
+            <p data-i18n="citiesSub">Wybierz miasto i zacznij od questa na miejscu.</p>
+          </div>
+          <ul class="cities">
+            <li>
+              <a class="city" href="#pobierz" data-city="warszawa"
+                ><span class="ph"
+                  ><img
+                    src="assets/img/warszawa.webp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    alt="Pomnik Syrenki na Rynku Starego Miasta w Warszawie"
+                    data-i18n-alt="altWaw" /></span
+                ><span class="name" data-i18n="cWaw">Warszawa</span></a
+              >
+            </li>
+            <li>
+              <a class="city" href="#pobierz" data-city="krakow"
+                ><span class="ph"
+                  ><img
+                    src="assets/img/krakow.webp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    alt="Bazylika Mariacka na Rynku Głównym w Krakowie"
+                    data-i18n-alt="altKrk" /></span
+                ><span class="name" data-i18n="cKrk">Kraków</span></a
+              >
+            </li>
+            <li>
+              <a class="city" href="#pobierz" data-city="poznan"
+                ><span class="ph"
+                  ><img
+                    src="assets/img/poznan.webp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    alt="Ratusz i kolorowe kamienice na Starym Rynku w Poznaniu"
+                    data-i18n-alt="altPoz" /></span
+                ><span class="name">Poznań</span></a
+              >
+            </li>
+            <li>
+              <a class="city" href="#pobierz" data-city="wroclaw"
+                ><span class="ph"
+                  ><img
+                    src="assets/img/wroclaw.webp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    alt="Katedra na Ostrowie Tumskim we Wrocławiu"
+                    data-i18n-alt="altWro" /></span
+                ><span class="name">Wrocław</span></a
+              >
+            </li>
+            <li>
+              <a class="city" href="#pobierz" data-city="trojmiasto"
+                ><span class="ph"
+                  ><img
+                    src="assets/img/trojmiasto.webp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    alt="Długi Targ i Ratusz Głównego Miasta w Gdańsku"
+                    data-i18n-alt="altTri" /></span
+                ><span class="name" data-i18n="cTri">Trójmiasto</span></a
+              >
+            </li>
+            <li>
+              <a class="city" href="#pobierz" data-city="rzeszow"
+                ><span class="ph"
+                  ><img
+                    src="assets/img/rzeszow.webp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    alt="Zamek Lubomirskich w Rzeszowie"
+                    data-i18n-alt="altRze" /></span
+                ><span class="name">Rzeszów</span></a
+              >
+            </li>
+          </ul>
+          <p class="muted" data-i18n="citiesMore">Kolejne miasta wkrótce.</p>
+        </div>
+      </section>
+
+      <!-- 7. Partners -->
+      <section id="partnerzy" class="partners">
+        <div class="wrap">
+          <div class="partners-copy">
+            <p class="kicker" data-i18n="partKicker">Dla partnerów</p>
+            <h2 class="display h2" data-i18n="partTitle">Przyprowadzimy do Ciebie nowych gości.</h2>
+            <p class="lead" data-i18n="partText">
+              Gracze ENYA szukają lokalnych miejsc. Wpisz się w questy, stwórz własny i płać tylko od tego, co
+              u Ciebie kupią.
+            </p>
+            <div class="model">
+              <p class="display" data-i18n="partModelHead">Płacisz za efekt.</p>
+              <p data-i18n="partModel">
+                Rozliczamy się od zakupów klientów, których przyprowadzi ENYA. Warunki ustalamy indywidualnie.
+              </p>
+            </div>
+            <div class="lists">
+              <div>
+                <h3 data-i18n="whoHead">Dla kogo</h3>
+                <ul>
+                  <li data-i18n="who1">Restauracje i kawiarnie</li>
+                  <li data-i18n="who2">Instytucje kultury</li>
+                  <li data-i18n="who3">Organizatorzy wycieczek</li>
+                  <li data-i18n="who4">Miasta i organizacje turystyczne</li>
+                  <li data-i18n="who5">Marki</li>
+                </ul>
+              </div>
+              <div>
+                <h3 data-i18n="gainHead">Co zyskujesz</h3>
+                <ul>
+                  <li data-i18n="gain1">Nowi goście przyprowadzeni questem</li>
+                  <li data-i18n="gain2">Obecność na mapie ENYA</li>
+                  <li data-i18n="gain3">Własne questy</li>
+                  <li data-i18n="gain4">Promocja dzielnicy lub miasta</li>
+                </ul>
+              </div>
+            </div>
+            <p class="sponsored">
+              <span data-i18n="partSponsored">Questy sponsorowane dla marek i sieci?</span>
+              <a href="#partner-form" data-i18n="partTalk">Porozmawiajmy</a>
+            </p>
+          </div>
+
+          <div id="partner-form" class="form-card">
+            <form id="pform" novalidate>
+              <h3 class="display" data-i18n="formHead">Zgłoś swoje miejsce</h3>
+              <div class="field">
+                <label for="pf-name" data-i18n="fName">Nazwa</label
+                ><input id="pf-name" name="name" type="text" autocomplete="organization" required />
+              </div>
+              <div class="field">
+                <label for="pf-type" data-i18n="fType">Typ partnera</label>
+                <select id="pf-type" name="type" required>
+                  <option value="restauracja" data-i18n="t1">Restauracja lub kawiarnia</option>
+                  <option value="kultura" data-i18n="t2">Instytucja kultury</option>
+                  <option value="wycieczki" data-i18n="t3">Organizator wycieczek</option>
+                  <option value="miasto" data-i18n="t4">Miasto lub organizacja turystyczna</option>
+                  <option value="marka" data-i18n="t5">Marka</option>
+                </select>
+              </div>
+              <div class="two">
+                <div class="field">
+                  <label for="pf-city" data-i18n="fCity">Miasto</label
+                  ><input id="pf-city" name="city" type="text" autocomplete="address-level2" required />
+                </div>
+                <div class="field">
+                  <label for="pf-phone" data-i18n="fPhone">Telefon (opcjonalnie)</label
+                  ><input id="pf-phone" name="phone" type="tel" autocomplete="tel" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="pf-email">E-mail</label
+                ><input id="pf-email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="pf-msg" data-i18n="fMsg">Wiadomość</label
+                ><textarea id="pf-msg" name="message" rows="3"></textarea>
+              </div>
+              <p class="rodo">
+                <span data-i18n="fRodo"
+                  >Przycisk otworzy gotową wiadomość w Twojej poczcie; dane dostaniemy dopiero, gdy ją wyślesz
+                  na kontakt@enya-app.com. Administratorem danych jest ENRIKA GAWLOWSKA (NIP 8133618217).
+                  Wykorzystamy je wyłącznie do kontaktu w sprawie współpracy. Szczegóły:</span
+                >
+                <a href="https://enya-app.com/prywatnosc.html" data-i18n="privacy">Polityka prywatności</a>.
+              </p>
+              <p class="form-error" role="alert" hidden></p>
+              <button class="btn btn-dark" type="submit" data-i18n="partCta">Zostań partnerem</button>
+            </form>
+            <div class="form-ok" role="status" hidden>
+              <h3 class="display" data-i18n="okTitle">Wiadomość czeka w Twojej poczcie.</h3>
+              <p data-i18n="okText">
+                Wyślij ją, a odezwiemy się w ciągu 2 dni roboczych. Poczta się nie otworzyła? Napisz na
+                kontakt@enya-app.com.
+              </p>
+              <button class="btn-outline-dark" type="button" data-i18n="okAgain">Wróć do formularza</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Trust: hidden until there are real logos and quotes. Remove "hidden" to show it. -->
+      <section class="section" aria-label="Partnerzy i patroni pilotażu" hidden>
+        <div class="wrap stack">
+          <h2 class="display h2">Partnerzy i patroni pilotażu</h2>
+        </div>
+      </section>
+
+      <!-- 9. FAQ -->
+      <section id="faq" class="section">
+        <div class="wrap faq-grid">
+          <h2 class="display h2" data-i18n="faqTitle">Pytania</h2>
+          <div class="faq">
+            <details name="faq" open>
+              <summary data-i18n="q1">Czy ENYA jest darmowa?</summary>
+              <p data-i18n="a1">Tak. Gra w pilotażu jest bezpłatna i nie wymaga zakładania konta.</p>
+            </details>
+            <details name="faq">
+              <summary data-i18n="q2">W jakich miastach działa?</summary>
+              <p data-i18n="a2">
+                W pilotażu gramy w 6 miastach: Warszawa, Kraków, Poznań, Wrocław, Trójmiasto i Rzeszów.
+                Kolejne miasta wkrótce.
+              </p>
+            </details>
+            <details name="faq">
+              <summary data-i18n="q6">Co się dzieje po zakończeniu pilotażu?</summary>
+              <p data-i18n="a6">
+                ENYA działa dalej. Świąteczne questy kończą się 15 stycznia 2027, a Twoje punkty i odznaki
+                zostają w aplikacji.
+              </p>
+            </details>
+            <details name="faq">
+              <summary data-i18n="q7">Jak zostać partnerem?</summary>
+              <p data-i18n="a7">
+                Wypełnij formularz w sekcji Dla partnerów. Płacisz za efekt, a szczegóły ustalamy
+                indywidualnie.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="polityka" class="section section-top0">
+        <div class="wrap">
+          <h2 class="display h2" data-i18n="polTitle">Polityka prywatności: wersje 5 i 6</h2>
+          <p class="muted" data-i18n-html="polText">
+            24 listopada 2026 zaktualizowaliśmy politykę prywatności. Wersja 5 opisuje kopię bezpieczeństwa:
+            kopiujemy dane serwera przed zmianą struktury bazy i przed importem miejsc. Kopia leży najwyżej 7
+            dni i służy wyłącznie do naprawy po błędzie. Wersja 6 opisuje plany wyjazdu zapisywane wyłącznie
+            na urządzeniu, opcjonalne konto e-mail i odbiór nagrody u partnera. Te funkcje będziemy włączać
+            stopniowo. Opisuje też okresy przechowywania i prawo sprzeciwu, m.in. wobec wykrywania nadużyć.
+            Zakres pomiaru się nie zmienił, więc nie pytamy ponownie o zgodę na pomiar. Pełny tekst:
+            <a href="https://enya-app.com/prywatnosc.html">enya-app.com/prywatnosc.html</a>. Ten wpis:
+            <a href="https://start.enya-app.com/">start.enya-app.com</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- 10. Final CTA -->
+      <section id="pobierz" class="final">
+        <div class="wrap">
+          <p class="city-chip" hidden>
+            <span data-i18n="cityChip">Zaczynasz w:</span> <span class="city-name"></span>
+          </p>
+          <h2 class="display" data-i18n="endTitle">Twoja przygoda zaczyna się za rogiem. Zagraj.</h2>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#pobierz" data-web data-i18n="ctaWeb">Zagraj w przeglądarce</a>
+            <a class="btn btn-ghost" href="#pobierz" data-ios hidden>App Store</a>
+            <a class="btn btn-ghost" href="#pobierz" data-android hidden>Google Play</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="who">
+          <span class="logo" aria-hidden="true">
+            <svg
+              width="20"
+              height="25"
+              viewBox="0 0 24 30"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M12 2.5a7.5 7.5 0 0 0-7.5 7.5c0 4.6 4.3 8 7.5 11.5 3.2-3.5 7.5-6.9 7.5-11.5A7.5 7.5 0 0 0 12 2.5z"
+              />
+              <circle cx="12" cy="10" r="2.6" />
+              <path d="M12 21.5l-3.2 5.5M12 21.5l2.8 3 2.6 0.6" />
+            </svg>
+            <span>ENYA</span>
+          </span>
+          <p data-i18n="jdg">Usługodawca: ENRIKA GAWLOWSKA · NIP 8133618217 · kontakt@enya-app.com</p>
+        </div>
+        <div class="foot-right">
+          <nav class="foot-nav" aria-label="Stopka" data-i18n-aria="footLabel">
+            <a href="https://enya-app.com/regulamin.html" data-i18n="terms">Regulamin</a>
+            <a href="https://enya-app.com/prywatnosc.html" data-i18n="privacy">Polityka prywatności</a>
+            <a href="mailto:kontakt@enya-app.com" data-i18n="contact">Kontakt</a>
+            <a
+              href="mailto:kontakt@enya-app.com?subject=ENYA%20-%20inwestorzy%20i%20media"
+              data-i18n="investors"
+              >Inwestorzy i media</a
+            >
+          </nav>
+          <div class="lang foot-lang" role="group" aria-label="Język / Language">
+            <button type="button" data-lang="pl" aria-pressed="true">Polski</button>
+            <button type="button" data-lang="en" aria-pressed="false">English</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <aside class="dock" aria-label="Szybki start" data-i18n-aria="dockLabel">
+      <div class="mob-cta only-mob">
+        <a class="btn btn-primary" href="#pobierz" data-store data-i18n="ctaApp">Pobierz aplikację</a>
+        <a class="text" href="#pobierz" data-web data-or-web hidden data-i18n="orWeb"
+          >albo zagraj w przeglądarce</a
+        >
+      </div>
+    </aside>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
