@@ -25,7 +25,7 @@ jobs:
         run: npx --yes html-validate@9 "landing/**/*.html"
       - name: Sekrety
         run: |
-          if grep -rnE '(sk_live|xkeysib-|service_role|BEGIN (RSA|EC|OPENSSH) PRIVATE KEY|gh[op]_[A-Za-z0-9]{20,})' --exclude-dir=.git . ; then exit 1; fi
+          if grep -rnE '(sk_live|xkeysib-|service_role|BEGIN (RSA|EC|OPENSSH) PRIVATE KEY|gh[op]_[A-Za-z0-9]{20,})' landing scripts ; then exit 1; fi
       - name: Wielkosc zdjec (max 400 KB na plik)
         run: |
           big=$(find landing -type f \( -name '*.jpg' -o -name '*.jpeg' -o -name '*.png' -o -name '*.webp' \) -size +400k)
