@@ -30,12 +30,12 @@ jobs:
         run: |
           big=$(find landing -type f \( -name '*.jpg' -o -name '*.jpeg' -o -name '*.png' -o -name '*.webp' \) -size +400k)
           if [ -n "$big" ]; then echo "Za duze zdjecia (skompresuj do WebP):"; echo "$big"; exit 1; fi
-      - name: Przegladarka testowa (Chrome for Testing, zgodna para)
+      - name: ChromeDriver zgodny z Chrome runnera
         run: |
-          B="$RUNNER_TEMP/browsers"
-          CHROME=$(npx --yes @puppeteer/browsers@2 install chrome@stable --path "$B" | tail -n 1 | awk '{print $2}')
-          DRIVER=$(npx --yes @puppeteer/browsers@2 install chromedriver@stable --path "$B" | tail -n 1 | awk '{print $2}')
-          test -x "$CHROME" && test -x "$DRIVER"
+          CHROME=$(command -v google-chrome)
+          MAJOR=$("$CHROME" --version | grep -oE '[0-9]+' | head -n 1)
+          DRIVER=$(npx --yes @puppeteer/browsers@2 install "chromedriver@$MAJOR" --path "$RUNNER_TEMP/browsers" | tail -n 1 | awk '{print $2}')
+          test -x "$DRIVER"
           echo "CHROME_BIN=$CHROME" >> "$GITHUB_ENV"
           echo "CHROMEDRIVER_BIN=$DRIVER" >> "$GITHUB_ENV"
           "$CHROME" --version; "$DRIVER" --version
