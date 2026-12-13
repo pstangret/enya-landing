@@ -1,0 +1,37 @@
+name: landing
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: landing-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Bramka landingu
+        run: python3 scripts/check-landing.py
+      - name: HTML
+        run: npx --yes html-validate@9 "landing/**/*.html"
+      - name: Sekrety
+        run: |
+          if grep -rnE '(sk_live|xkeysib-|service_role|BEGIN (RSA|EC|OPENSSH) PRIVATE KEY|gh[op]_[A-Za-z0-9]{20,})' --exclude-dir=.git . ; then exit 1; fi
+      - name: Wielkosc zdjec (max 400 KB na plik)
+        run: |
+          big=$(find landing -type f \( -name '*.jpg' -o -name '*.jpeg' -o -name '*.png' -o -name '*.webp' \) -size +400k)
+          if [ -n "$big" ]; then echo "Za duze zdjecia (skompresuj do WebP):"; echo "$big"; exit 1; fi
+      - name: Dostepnosc (axe)
+        run: |
+          npx --yes http-server@14 landing -p 8080 -s &
+          sleep 3
+          npx --yes @axe-core/cli@4 http://localhost:8080/index.html --exit
