@@ -13,3 +13,8 @@
 ## Fonts (SIL Open Font License 1.1, license files in assets/fonts)
 - Rubik, The Rubik Project Authors
 - Archivo, The Archivo Project Authors (Omnibus-Type)
+
+## Partner photos and logos (assets/img/partnerzy, supplied by pilot partners for this page, December 2026)
+- Logos: Manufaktura Cukierków, Forum Horyzonty, Pyra Bar, Goldwasser, Proza (no logo files from Pod Samsonem, Muzeum Pana Tadeusza, Muzeum Historii Miasta Rzeszowa)
+- Photos: Pod Samsonem, Forum Horyzonty (frame from ENYA's own video), Pyra Bar, Goldwasser, Muzeum Pana Tadeusza, Proza (no venue photo from Manufaktura Cukierków)
+- muzeum-rzeszow.webp: credit required next to the photo: "Fot. REK, Muzeum Okręgowe w Rzeszowie" (shown on the page)
