@@ -4,7 +4,7 @@ const CONFIG = {
   appStoreUrl: '', // App Store listing. Empty = button hidden (no dead links, decision 975 e)
   playUrl: '', // Google Play listing. Empty = button hidden
   contactEmail: 'kontakt@enya-app.com', // partner form opens a pre-filled e-mail (no server, decision 975 e)
-  festive: true, // Christmas strip and hero photo. Set to false after 15 January 2027.
+  festive: true, // Christmas strip and hero photo. Set to false after 31 January 2027 (pilot extended).
 };
 
 const EN = {
@@ -15,7 +15,7 @@ const EN = {
   footLabel: 'Footer',
   pillarsLabel: 'What ENYA gives you',
   qrAlt: 'QR code: ENYA in your phone browser',
-  pilotBar: 'Christmas quests in 6 Polish cities. 1 December to 15 January.',
+  pilotBar: 'Christmas quests in 6 Polish cities. 1 December to 31 January.',
   pilotMore: 'Pilot details',
   nav1: 'How it works',
   nav2: 'Pilot',
@@ -62,7 +62,7 @@ const EN = {
   f6t: 'Wrapped',
   f6d: 'A trip summary you can share with a link, plus an idea for your next stop.',
   pilotLabel: 'Christmas pilot in 6 cities',
-  pilotDates: 'From 1 December<br>to 15 January',
+  pilotDates: 'From 1 December<br>to 31 January',
   pilotText:
     'Christmas markets, lights and places no guidebook shows. Finish a quest at home, then see what waits in another city.',
   pilotHook: 'Done the market at home? Try a quest in another city.',
@@ -80,6 +80,35 @@ const EN = {
   altWro: 'The Cathedral on Ostrów Tumski in Wrocław',
   altTri: 'Long Market and the Main Town Hall in Gdańsk',
   altRze: 'Lubomirski Castle in Rzeszów',
+  ppTitle: 'Pilot partners',
+  ppSub:
+    'Rewards and stops at 8 partners in 6 cities. To claim a reward, scan the ENYA QR code at the counter and show the staff your confirmation screen. Checking in at a venue needs no purchase.',
+  pr1: '15% off in-store purchases',
+  pt1: 'Once per player, cannot be combined with other offers',
+  pr2: 'A sweet surprise with your bill',
+  pt2: 'Chosen on the spot, once per player',
+  pr3: '10% off your order',
+  pt3: 'Once per player, excludes alcohol',
+  pr4: '15% off the whole menu',
+  pt4: 'For players who finish the quest; once per player; excludes alcohol',
+  pr5: 'Free takeaway coffee or winter tea',
+  pt5: 'For players who finish the quest; one per player',
+  pr6: '10% off your ticket',
+  pt6: 'At the museum ticket desk when you show the app; not valid for online tickets',
+  pa6: 'Rynek 6 (Golden Sun House)',
+  pr7: 'Coffee or tea for 5 zł and 10% off proziaki (local flatbreads)',
+  pt7: 'Classic coffee: black, cappuccino or latte; no seasonal drinks',
+  pr8: 'A stop with a task: find the Market Square on the model of 18th-century Rzeszów',
+  pt8: 'No reward; you tick off the stop by checking in in the app',
+  pa8: 'Rynek 12, entrance from ul. Baldachówka',
+  pcred: 'Photo: REK, Muzeum Okręgowe w Rzeszowie',
+  palt2: 'Entrance to Pod Samsonem restaurant on Freta Street in Warsaw',
+  palt3: 'Illuminated Horyzonty sign over the entrance in Krakow',
+  palt4: 'The bar and neon sign at Pyra Bar in Poznań',
+  palt5: 'Townhouses on the Motława river in Gdańsk, home to Goldwasser restaurant',
+  palt6: 'Entrance to the Pan Tadeusz Museum on the Market Square in Wrocław',
+  palt7: 'Proziaki flatbreads being made at Proza in Rzeszów',
+  palt8: 'Exhibition at the Museum of the History of Rzeszów: armour and militaria in a display case',
   partKicker: 'For partners',
   partTitle: 'We bring new guests to your door.',
   partText:
@@ -124,7 +153,7 @@ const EN = {
   q2: 'Which cities does it work in?',
   a2: 'The pilot runs in 6 cities: Warsaw, Krakow, Poznań, Wrocław, Tricity and Rzeszów. More cities coming soon.',
   q6: 'What happens after the pilot ends?',
-  a6: 'ENYA keeps running. Christmas quests end on 15 January 2027, and your points and badges stay in the app.',
+  a6: 'ENYA keeps running. Christmas quests end on 31 January 2027, and your points and badges stay in the app.',
   q7: 'How do I become a partner?',
   a7: 'Fill in the form in the For partners section. You pay for results, and we agree the details one to one.',
   polTitle: 'Privacy policy: versions 5 and 6',

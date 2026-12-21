@@ -37,4 +37,4 @@ parametrami `utm_*` i `miasto`.
 | Google Play publicznie (okolo 2026-12-12, decyzja 971) | `CONFIG.playUrl` |
 | App Store po zatwierdzeniu | `CONFIG.appStoreUrl` |
 | dokumenty prawnika (969 B2) | wlasne `regulamin.html` i `polityka-prywatnosci.html`, usunac wpisy z `_redirects` |
-| po 2027-01-15 | `CONFIG.festive = false`, nowy przekaz (969 sek. 7) |
+| po 2027-01-31 (pilotaz przedluzony z 15.01) | `CONFIG.festive = false`, nowy przekaz (969 sek. 7) |
